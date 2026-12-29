@@ -1,0 +1,1 @@
+{"fee_charged":"11718","result":{"tx_fee_bump_inner_success":{"transaction_hash":"1de6aadb06cb246de7fa652978e43fa805c325d839f8a21a425c07777348fdcf","result":{"fee_charged":"0","result":{"tx_success":[{"op_inner":{"invoke_host_function":{"success":"70d4e77a27fdc65a20b4c1b4159914a8e25c6ce80c1af5fc412dedefdfd9fa2f"}}}]},"ext":"v0"}}},"ext":"v0"}

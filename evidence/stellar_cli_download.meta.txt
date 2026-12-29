@@ -1,0 +1,2 @@
+UTC=2026-12-29T22:00:47.118Z
+URL=https://github.com/stellar/stellar-cli/releases/download/v30.0.1/stellar-cli-30.0.1-x86_64-pc-windows-msvc.tar.gz

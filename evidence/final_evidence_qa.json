@@ -1,0 +1,120 @@
+{
+  "all_checks_pass": true,
+  "artifacts": {
+    ".env.example": {
+      "bytes": 598,
+      "sha256": "6f726f2ac46e76cb5e71bc86664554afc94b5a37b7b9b4f4379afbc3b7f752d7"
+    },
+    "AGENTS.md": {
+      "bytes": 6098,
+      "sha256": "84615401e80da7f9e4137adc4359208b99ed66624802e32664f762ff763dac66"
+    },
+    "EVIDENCE.md": {
+      "bytes": 9272,
+      "sha256": "70a9905b9372ab37d30947425a55bf647ef60291ed7580c769e9077a7a1aa621"
+    },
+    "LICENSE": {
+      "bytes": 1102,
+      "sha256": "72ebac06563521818281acce43193fe32dfad7e157a85a93919a136684a837de"
+    },
+    "README.md": {
+      "bytes": 10077,
+      "sha256": "bc7342dc9dab14d882fbb2a727ae46db0f040e87e2d5cb65f8844e93e31f7637"
+    },
+    "app/ledger.py": {
+      "bytes": 7764,
+      "sha256": "cdfc59639a43fac718160967fdbc0dcc4a727f9be61fbcdb9738319ac8c55c8b"
+    },
+    "app/main.py": {
+      "bytes": 6230,
+      "sha256": "0f1f36d53cdb1de4a63ffa41c720fc528b64068aa8a1a31cb4b16059f9b18184"
+    },
+    "app/mcp_server.py": {
+      "bytes": 1804,
+      "sha256": "ea12fbb2dc2a55ef7b7e8e109b483457e290daa6723f55c6ec4ab7b59eb7b5ee"
+    },
+    "app/policy.py": {
+      "bytes": 11422,
+      "sha256": "ecb5a524faceff759bb1f54f55428de789875a161295dc0bcbace32b19db3b12"
+    },
+    "evidence/demo_payment_attempt2.json": {
+      "bytes": 9091,
+      "sha256": "385d64e7e40fcfac10e2fe696eedb95b0aba548ebaa4325d682fed1c06996082"
+    },
+    "evidence/demo_payment_cli_events.txt": {
+      "bytes": 5889,
+      "sha256": "68b5bd067a80ea8bf39f70f5e1e63d27c0bfc95d2e39a9641f7c59afc9e97687"
+    },
+    "evidence/demo_payment_horizon_effects.json": {
+      "bytes": 2542,
+      "sha256": "964a1e738588aab27818cf9bae639444461eb1cc3a0f6b44213791cd3108dac4"
+    },
+    "evidence/demo_payment_horizon_transaction.json": {
+      "bytes": 4634,
+      "sha256": "35b9ca7f71a1e8fc0227f5d6cbaca665e8aa4b904b2477f9ae4940c01d7980b4"
+    },
+    "evidence/demo_ps1.stdout": {
+      "bytes": 2463,
+      "sha256": "86d8bac2eeb675b71caf48a5dd74b2acd31ac492353ae70ca6d9dd10d1ba6b35"
+    },
+    "evidence/final_node_test.log": {
+      "bytes": 691,
+      "sha256": "a50bd1c4ee3284428750da7d9189c6c1fdea3c3f566f5816e0270c3073c54dfb"
+    },
+    "evidence/final_pytest.log": {
+      "bytes": 101,
+      "sha256": "18c50ff668074fe8742fcb871ecd6195d79ae593ce2e18d7000a91f5e4572aba"
+    },
+    "package-lock.json": {
+      "bytes": 21494,
+      "sha256": "da571e03f031e28f91c71964ae7fcb099cd0f06b363d5598b2250fc46470ae3a"
+    },
+    "package.json": {
+      "bytes": 421,
+      "sha256": "06825dfc48a850cba1fa680c76e69e7deee88a4dd647583f2fca55cd5174a35c"
+    },
+    "policies/default.json": {
+      "bytes": 645,
+      "sha256": "29436b26feb4b6a2e228508ba74c329fa446c04a3049a8d3fd2d7f6977a4c823"
+    },
+    "requirements.txt": {
+      "bytes": 116,
+      "sha256": "387abd4788b5854c4ea4449ba5042002ba6c9af737b1e4780b59cea11034e5f6"
+    },
+    "scripts/demo.ps1": {
+      "bytes": 1877,
+      "sha256": "150d5b3963826b9d7d32cec0b607e01e9eb0d01e9656af96741bad6687388bf7"
+    },
+    "scripts/run-pay.mjs": {
+      "bytes": 435,
+      "sha256": "70eb063947d61a0ef3304d3af6387dd276aa78fa36bc15977df563b806da5af5"
+    },
+    "signer/pay.mjs": {
+      "bytes": 11829,
+      "sha256": "3c52a76f39544d2dd7516af848f031b249e12a6d475fc90f7452f0ffbf59a1c8"
+    },
+    "signer/policy.mjs": {
+      "bytes": 8013,
+      "sha256": "b35f9f827686eae7ea9ff060635d727eadc2562a4b1357c5b0045d07a845b590"
+    },
+    "tests/test_policy.py": {
+      "bytes": 6967,
+      "sha256": "ecdd013ae958119f61b945ea6f7e375c544f5f7b762adc005442a57ccf7c2f16"
+    }
+  },
+  "checks": {
+    "cli_result_events": true,
+    "final_http_200": true,
+    "final_http_semantics": true,
+    "funding_horizon": true,
+    "payment_effects": true,
+    "payment_horizon": true,
+    "payment_operation": true,
+    "queue_no_balance_change": true,
+    "required_files": true,
+    "sidecar_success": true,
+    "tests_and_demo_logs": true
+  },
+  "horizon_url": "https://horizon-testnet.stellar.org/transactions/f9af215e98af1f848cd75ba34be35e8f162a238e1ab76dd131e6cec5b6e4f3ae",
+  "transaction_hash": "f9af215e98af1f848cd75ba34be35e8f162a238e1ab76dd131e6cec5b6e4f3ae"
+}

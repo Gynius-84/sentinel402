@@ -1,0 +1,20 @@
+
+> sentinel402@0.1.0 test
+> node --test signer/*.test.mjs
+
+✔ exact threshold is automatic and above threshold queues (3.6826ms)
+✔ hard cap, allowlists and network are fail closed (0.6857ms)
+✔ rolling usage blocks excess hourly and daily spend (0.553ms)
+✔ rolling budget is global across agent labels (0.3273ms)
+✔ revocation and URL validation deny payment (1.0389ms)
+✔ payment-required decoder accepts v2 and rejects malformed input (0.6377ms)
+✔ usage recording is atomic JSON and rolling spend reads it (4.3742ms)
+✔ invalid atomic values are rejected (0.419ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 143.1116

@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+secrets/
+*.secret
+*.key
+*.pem
+*.db
+*.db-shm
+*.db-wal
+.DS_Store

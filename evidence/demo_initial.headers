@@ -1,0 +1,26 @@
+HTTP/1.1 402 Payment Required
+Date: Tue, 29 Dec 2026 22:02:20 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 28
+Connection: keep-alive
+Cache-Control: no-store
+content-security-policy: default-src 'self';script-src 'self' 'unsafe-inline' https://w.soundcloud.com;style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;font-src 'self' https://fonts.gstatic.com;frame-src https://w.soundcloud.com;connect-src 'self' https://*.stellar.org https://*.stellar.expert https://soroban-testnet.stellar.org https://mainnet.sorobanrpc.com;img-src 'self' data: https:;base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"1c-sxEPA9hE4Il0NwxsRbJGqT1LFbQ"
+origin-agent-cluster: ?1
+payment-required: eyJ4NDAyVmVyc2lvbiI6MiwiZXJyb3IiOiJQYXltZW50IHJlcXVpcmVkIiwicmVzb3VyY2UiOnsidXJsIjoiaHR0cHM6Ly9zdGVsbGFyLm9yZy94NDAyLWRlbW8vYXBpL3Byb3RlY3RlZC90ZXN0bmV0IiwiZGVzY3JpcHRpb24iOiJBY2Nlc3MgdG8gcHJvdGVjdGVkIGNvbnRlbnQiLCJtaW1lVHlwZSI6IiJ9LCJhY2NlcHRzIjpbeyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJzdGVsbGFyOnRlc3RuZXQiLCJhbW91bnQiOiIxMDAwMDAiLCJhc3NldCI6IkNCSUVMVEs2WUJaSlU1VVAyV1dRRVVDWUtMUFU2QVVOWjJCUTRXV0ZFSUUzVVNDSUhNWFFEQU1BIiwicGF5VG8iOiJHQ0hFSTRQUUVGSk9BMjdNTlpSUFFOTEdVUlM2S0FTVzc2WDVVWkNVWklYQ09KTEtYWUNYT1IyVyIsIm1heFRpbWVvdXRTZWNvbmRzIjozMDAsImV4dHJhIjp7ImFyZUZlZXNTcG9uc29yZWQiOnRydWV9fV19
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Accept-Encoding
+vary: Origin
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a71c16a4ba9ffe7e-MAD
+

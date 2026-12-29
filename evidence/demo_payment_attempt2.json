@@ -1,0 +1,53 @@
+{
+  "mode": "pay",
+  "broadcast": true,
+  "confirmed": true,
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Protected Content - x402 Stellar Demo</title>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n  <link href=\"https://fonts.googleapis.com/css2?family=Inconsolata:wght@600;700&family=Inter:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n  <link rel=\"icon\" href=\"https://cdn.sanity.io/images/e2r40yh6/production-i18n/d4809d7123ca78f57b05601982932f5cfa62c3ac-32x32.png?w=32&h=32&fm=png\" sizes=\"32x32\" />\n  <link rel=\"icon\" href=\"https://cdn.sanity.io/images/e2r40yh6/production-i18n/d4809d7123ca78f57b05601982932f5cfa62c3ac-32x32.png?w=96&h=96&fm=png\" sizes=\"96x96\" />\n  <link rel=\"icon\" href=\"https://cdn.sanity.io/images/e2r40yh6/production-i18n/d4809d7123ca78f57b05601982932f5cfa62c3ac-32x32.png?w=192&h=192&fm=png\" sizes=\"192x192\" />\n  <style>\n    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }\n    html {\n      line-height: 1.5;\n      -webkit-text-size-adjust: 100%;\n      text-size-adjust: 100%;\n      tab-size: 4;\n      -webkit-tap-highlight-color: transparent;\n    }\n    a { color: inherit; text-decoration: inherit; }\n    h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }\n    img, svg, video, canvas, audio, iframe, embed, object { display: block; vertical-align: middle; }\n    img, video { max-width: 100%; height: auto; }\n    body {\n      font-family: \"Inter\", system-ui, -apple-system, sans-serif;\n      background: #f8f8f8;\n      color: #171717;\n      line-height: 24px;\n      min-height: 100vh;\n      display: flex;\n      flex-direction: column;\n    }\n    header {\n      border-bottom: 1px solid #e2e2e2;\n      background: #fcfcfc;\n    }\n    nav {\n      width: 100%;\n      padding: 8px 32px;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n    }\n    .nav-link {\n      display: flex;\n      align-items: center;\n      gap: 8px;\n      text-decoration: none;\n      color: #171717;\n      line-height: 24px;\n    }\n    .nav-brand {\n      font-size: 16px;\n      line-height: 24px;\n      font-weight: 600;\n      letter-spacing: -0.025em;\n      color: #171717;\n    }\n    .nav-badge {\n      font-family: Inconsolata;\n      font-weight: 700;\n      font-size: 16px;\n      line-height: 24px;\n      letter-spacing: -0.32px;\n      border-radius: 9999px;\n      padding: 2px 8px;\n      background: #fbfaff;\n      border: 1px solid #d7cff9;\n      color: #5746af;\n    }\n    .content {\n      flex: 1;\n      max-width: 960px;\n      width: 100%;\n      margin: 0 auto;\n      padding: 80px 24px;\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      gap: 24px;\n      text-align: center;\n    }\n    .badge {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #fcfcfc;\n      color: #18794e;\n      padding: 4px 12px;\n      border-radius: 9999px;\n      font-size: 14px;\n      line-height: 20px;\n      font-weight: 600;\n      border: 1px solid #e2e2e2;\n    }\n    .badge-dot {\n      width: 8px;\n      height: 8px;\n      border-radius: 50%;\n      background: #30a46c;\n    }\n    h1 {\n      font-size: 40px;\n      line-height: 48px;\n      font-weight: 600;\n      letter-spacing: -1.6px;\n      color: #171717;\n    }\n    .description {\n      font-size: 16px;\n      line-height: 24px;\n      font-weight: 500;\n      color: #171717;\n      max-width: 600px;\n    }\n    .tx-link-container {\n      font-size: 14px;\n      line-height: 20px;\n      font-weight: 500;\n      color: #6f6f6f;\n    }\n    .tx-link-container a {\n      color: #5746af;\n      text-decoration: none;\n      display: inline-flex;\n      align-items: center;\n      gap: 4px;\n      font-size: 16px;\n      line-height: 24px;\n    }\n    .tx-link-container a:hover {\n      text-decoration: underline;\n    }\n    .embed-wrapper {\n      background: #fcfcfc;\n      border-radius: 8px;\n      padding: 24px;\n      border: 1px solid #e2e2e2;\n      width: 100%;\n      max-width: 720px;\n    }\n    iframe {\n      border: none;\n      border-radius: 8px;\n      width: 100%;\n    }\n    .attribution {\n      font-size: 12px;\n      line-height: 16px;\n      margin-top: 12px;\n      color: #6f6f6f;\n    }\n    .attribution a {\n      color: #6f6f6f;\n      text-decoration: none;\n    }\n    .attribution a:hover {\n      text-decoration: underline;\n      color: #171717;\n    }\n    footer {\n      width: 100%;\n      border-top: 1px solid #e2e2e2;\n      padding: 24px 32px;\n      text-align: center;\n      font-size: 14px;\n      line-height: 20px;\n      color: #6f6f6f;\n    }\n    footer a {\n      color: #5746af;\n      text-decoration: none;\n    }\n    footer a:hover {\n      text-decoration: underline;\n    }\n  </style>\n</head>\n<body>\n  <header>\n    <nav>\n      <a href=\"https://stellar.org/x402-demo\" class=\"nav-link\">\n        <span class=\"nav-brand\">Stellar</span>\n        <span class=\"nav-badge\">x402</span>\n      </a>\n    </nav>\n  </header>\n\n  <div class=\"content\">\n    <span class=\"badge\"><span class=\"badge-dot\"></span>Payment Verified</span>\n    <h1>Content Unlocked</h1>\n    <p class=\"description\">\n      Your x402 payment was settled on Stellar. The facilitator verified your signed authorization\n      entries and submitted the transaction on-chain. Enjoy this exclusive track below.\n    </p>\n    <p class=\"tx-link-container\"><a href=\"https://stellar.expert/explorer/testnet/tx/f9af215e98af1f848cd75ba34be35e8f162a238e1ab76dd131e6cec5b6e4f3ae\" target=\"_blank\" rel=\"noopener noreferrer\">View transaction on Stellar Expert <span aria-hidden=\"true\">&#8599;</span></a></p>\n    <div class=\"embed-wrapper\">\n      <iframe\n        width=\"100%\"\n        height=\"300\"\n        scrolling=\"no\"\n        frameborder=\"no\"\n        allow=\"autoplay\"\n        src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2044190296&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true\"\n      ></iframe>\n      <div class=\"attribution\">\n        <a href=\"https://soundcloud.com/dan-kim-675678711\" title=\"danXkim\" target=\"_blank\" rel=\"noopener noreferrer\">danXkim</a> · <a href=\"https://soundcloud.com/dan-kim-675678711/x402\" title=\"x402 (DJ Reppel Remix)\" target=\"_blank\" rel=\"noopener noreferrer\">x402 (DJ Reppel Remix)</a>\n      </div>\n    </div>\n  </div>\n\n  <footer>\n    Powered by\n    <a href=\"https://www.x402.org/\" target=\"_blank\" rel=\"noopener noreferrer\">x402</a>\n    on\n    <a href=\"https://stellar.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Stellar</a>\n    &mdash; learn more in the\n    <a href=\"https://developers.stellar.org/docs/build/apps/x402\" target=\"_blank\" rel=\"noopener noreferrer\">Stellar docs</a>.\n  </footer>\n</body>\n</html>",
+  "paymentResponse": {
+    "success": true,
+    "payer": "GC2GSDKSDQDV24PAFMQAJ6QAQMXURNAD2S4XBM2ZPVX7TXHVH5WPPECD",
+    "transaction": "f9af215e98af1f848cd75ba34be35e8f162a238e1ab76dd131e6cec5b6e4f3ae",
+    "network": "stellar:testnet"
+  },
+  "paymentResponseError": null,
+  "transactionHash": "f9af215e98af1f848cd75ba34be35e8f162a238e1ab76dd131e6cec5b6e4f3ae",
+  "horizonTransactionUrl": "https://horizon-testnet.stellar.org/transactions/f9af215e98af1f848cd75ba34be35e8f162a238e1ab76dd131e6cec5b6e4f3ae",
+  "signer": "GC2GSDKSDQDV24PAFMQAJ6QAQMXURNAD2S4XBM2ZPVX7TXHVH5WPPECD",
+  "url": "https://stellar.org/x402-demo/api/protected/testnet",
+  "requirement": {
+    "scheme": "exact",
+    "network": "stellar:testnet",
+    "amount": "100000",
+    "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+    "payTo": "GCHEI4PQEFJOA27MNZRPQNLGURS6KASW76X5UZCUZIXCOJLKXYCXOR2W",
+    "maxTimeoutSeconds": 300,
+    "extra": {
+      "areFeesSponsored": true
+    }
+  },
+  "decision": {
+    "allowed": true,
+    "requiresApproval": false,
+    "hardDenied": false,
+    "queue": false,
+    "reasons": [],
+    "amountAtomic": "100000",
+    "hourlySpentAtomic": "0",
+    "dailySpentAtomic": "0",
+    "evaluatedAt": "2026-12-29T22:07:30.426Z",
+    "policySha256": "e1348bfdc3fc7316dda4293a83bbeb6225981dfd462200aeb73b36dfa6cae0da",
+    "preflight": {
+      "ok": true,
+      "simulation": "stellar contract invoke --send=no",
+      "decimals": 7,
+      "allowanceAtomic": "0",
+      "allowanceSufficient": false,
+      "allowanceRequired": false,
+      "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+      "payer": "GC2GSDKSDQDV24PAFMQAJ6QAQMXURNAD2S4XBM2ZPVX7TXHVH5WPPECD",
+      "spender": "GCHEI4PQEFJOA27MNZRPQNLGURS6KASW76X5UZCUZIXCOJLKXYCXOR2W"
+    }
+  },
+  "usageRecorded": true
+}

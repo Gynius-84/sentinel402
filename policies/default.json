@@ -1,0 +1,23 @@
+{
+  "network": "stellar:testnet",
+  "scheme": "exact",
+  "allowed_url_prefixes": [
+    "https://stellar.org/x402-demo/"
+  ],
+  "allowed_pay_to": [
+    "GCHEI4PQEFJOA27MNZRPQNLGURS6KASW76X5UZCUZIXCOJLKXYCXOR2W"
+  ],
+  "allowed_assets": [
+    "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA"
+  ],
+  "max_per_transaction_atomic": "1000000",
+  "auto_approve_max_atomic": "100000",
+  "max_hourly_atomic": "1000000",
+  "max_daily_atomic": "5000000",
+  "require_sep41_preflight": true,
+  "require_allowance": false,
+  "allow_testnet_payments": true,
+  "revoked": false,
+  "revoked_pay_to": [],
+  "revoked_agents": []
+}

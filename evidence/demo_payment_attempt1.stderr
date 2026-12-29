@@ -1,0 +1,9 @@
+Error: ❌ error: rpc-url is used but network passphrase is missing, use `--network-passphrase` or `STELLAR_NETWORK_PASSPHRASE`
+
+    at invoke (file:///D:/BUGSHUNTING/work/STELLAR_HACKS/sentinel402/signer/pay.mjs:72:36)
+    at sep41Preflight (file:///D:/BUGSHUNTING/work/STELLAR_HACKS/sentinel402/signer/pay.mjs:75:27)
+    at preflightFor (file:///D:/BUGSHUNTING/work/STELLAR_HACKS/sentinel402/signer/pay.mjs:122:79)
+    at file:///D:/BUGSHUNTING/work/STELLAR_HACKS/sentinel402/signer/pay.mjs:167:18
+    at Array.map (<anonymous>)
+    at main (file:///D:/BUGSHUNTING/work/STELLAR_HACKS/sentinel402/signer/pay.mjs:164:72)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)

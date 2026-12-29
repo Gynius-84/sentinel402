@@ -1,0 +1,2 @@
+MCP_STDIO_INITIALIZED sentinel402 0.1.0
+MCP_STDIO_TOOLS ['policy_status', 'safe_x402_fetch']
