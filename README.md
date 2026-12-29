@@ -8,7 +8,8 @@ signer. It was built for **Stellar Hacks: Full Orbit** (DoraHacks #2507).
 > **Scope:** `stellar:testnet` only. The default policy allows only the public
 > Stellar x402 demo, one demo recipient, and one testnet USDC SEP-41 contract.
 > This is not a mainnet wallet, a custodial service, or a submitted hackathon
-> entry. No public repository, DoraHacks submission, or KYC has been performed.
+> entry. The public repository is https://github.com/Gynius-84/sentinel402;
+> no DoraHacks submission or KYC has been performed.
 
 ## What is implemented
 
@@ -59,7 +60,8 @@ environment, redacted from captured output, and never written to source files.
 
 ## Requirements
 
-- Windows with Git Bash or PowerShell (the commands below use the local layout).
+- Windows with Git Bash or PowerShell, or Linux/macOS (the commands below show
+  Windows paths; on POSIX use `.venv/bin/python` and `tools/stellar`).
 - Python 3.14 (tested with 3.14.11), Node 24.21.0, npm 11.19.0.
 - Stellar CLI 30.0.1 at `tools/stellar.exe`.
 - A **new Testnet-only** wallet with a small USDC balance for an actual payment.
@@ -69,15 +71,13 @@ environment, redacted from captured output, and never written to source files.
 
 From the project root:
 
+Create the virtualenv first with `py -3.14 -m venv .venv` on Windows Git Bash
+(or `python3 -m venv .venv` on POSIX), then from the root of your clone run:
+
 ```bash
-cd D:/BUGSHUNTING/work/STELLAR_HACKS/sentinel402
 .venv/Scripts/python.exe -m pip install -r requirements.txt
 npm ci
-tools/stellar.exe --version
-```
-
-For a fresh machine, create `.venv` with Python 3.14 first, then run the same
-commands. `requirements.txt` pins the tested Python packages and
+``` `requirements.txt` pins the tested Python packages and
 `package-lock.json` pins the npm dependency tree.
 
 The CLI used for the evidence was downloaded from the official release:
@@ -87,7 +87,8 @@ https://github.com/stellar/stellar-cli/releases/download/v30.0.1/stellar-cli-30.
 SHA-256: 5511d1c40f733b936bb6cd61d9296c318581b2fffc534402d0be0aea3a2427e3
 ```
 
-Extract it so that `tools/stellar.exe` exists. `tools/`, `.venv/`,
+Extract it so that `tools/stellar.exe` exists, then check it with
+`tools/stellar.exe --version` (or `tools/stellar --version` on POSIX). `tools/`, `.venv/`,
 `node_modules/`, `secrets/`, `.env`, and local SQLite files are ignored by git.
 
 ## Configuration
@@ -237,8 +238,9 @@ rolling budgets across different agent labels, and the FastAPI dry-run path.
 - This is a local reference implementation, not a hardened multi-tenant
   service. The SQLite/JSON ledgers are local trust boundaries; anyone with
   write access to those files or the signer secret can bypass local controls.
-- No mainnet, real-value payment, push, public repo creation, DoraHacks
-  registration/submission, or KYC was performed.
+- No mainnet transaction or real-value payment was performed. The public
+  repository is https://github.com/Gynius-84/sentinel402; no DoraHacks
+  registration/submission or KYC has been performed.
 
 ## License
 

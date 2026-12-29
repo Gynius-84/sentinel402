@@ -1,8 +1,9 @@
 # Sentinel402 — Testnet evidence
 
 Evidence checkpoint: **2026-12-29T22:13:36.648Z** (UTC). All value-bearing
-activity below is on **Stellar Testnet**. No mainnet transaction, real-value
-payment, push, public repository creation, DoraHacks submission, account
+activity below is on **Stellar Testnet**. No mainnet transaction or real-value
+payment was performed. The public repository is
+https://github.com/Gynius-84/sentinel402; no DoraHacks submission, account
 registration, or KYC was performed.
 
 The private Testnet key is stored only in ignored `secrets/testnet_secret.key`
